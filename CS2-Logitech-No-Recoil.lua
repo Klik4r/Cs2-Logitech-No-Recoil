@@ -1,7 +1,7 @@
 
 local M4A4 = 6
-local AK47 = 5
-local M4A1s = 4
+local AK47 = 1
+local M4A1s = 3
 
 -- change the ingame sensitivity
 local InGameSens = 1
